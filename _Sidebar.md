@@ -1,5 +1,5 @@
 ## 设计
-- [风格](https://github.com/neko-dev/neko.css/wiki/%E9%A3%8E%E6%A0%BC)
+- [设计规范](https://github.com/neko-dev/neko.css/wiki/%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83)
 
 ## 开发
 - [构建工具 Build tools](https://github.com/neko-dev/neko.css/wiki/%E6%9E%84%E5%BB%BA%E5%B7%A5%E5%85%B7-Build-tools)
