@@ -1,5 +1,3 @@
-## 构建工具 Build tools
-
 ### [gulp](https://github.com/gulpjs/gulp)
 The streaming build system
 
@@ -23,23 +21,3 @@ cssnano compresses your css.
 
 ### [conventional-changelog](https://github.com/conventional-changelog/conventional-changelog)
 Generate a CHANGELOG from git metadata
-
-## 开发工作流 Workflows
-```bash
-npm install
-npm run dev
-```
-监听文件更新，自动构建。
-Watch file updates, auto build.
-
-```bash
-npm run clean
-```
-Delete the dist folder.
-删除 dist 文件夹
-
-```bash
-npm run build
-```
-Start a building.
-执行一次构建。
