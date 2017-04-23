@@ -55,3 +55,22 @@ Button 默认最小宽度
 $level: 1~5 之间的等级
 
 输出 box-shadow
+
+# Helper 辅助
+
+### Margin/Padding 边距
+
+$[m/p]-{$direction}-{$level}
+
+m: margin
+p: padding
+$direction: l(eft), r(ight), t(op), b(ottom)
+$level: 1-5 之间的等级。每个等级之间相差 8px
+
+### 水平居中
+
+$helper-center
+
+### 垂直居中
+
+$helper-valign
