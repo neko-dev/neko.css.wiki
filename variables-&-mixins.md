@@ -58,23 +58,19 @@ $level: 1~5 之间的等级
 
 # Helper 辅助
 
-### Margin/Padding 边距
+### $[m/p]-{$direction}-{$level}
 
-$[m/p]-{$direction}-{$level}
+> 边距和填充
 
 m: margin
 p: padding
 $direction: l(eft), r(ight), t(op), b(ottom)
 $level: 1-5 之间的等级。每个等级之间相差 8px
 
-### 水平居中
-
-$helper-center
+### $helper-center
 
 > 使任意元素水平居中
 
-### 垂直居中
-
-$helper-valign
+### $helper-valign
 
 > 使任何元素垂直居中
