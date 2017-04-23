@@ -71,6 +71,10 @@ $level: 1-5 之间的等级。每个等级之间相差 8px
 
 $helper-center
 
+> 使任意元素水平居中
+
 ### 垂直居中
 
 $helper-valign
+
+> 使任何元素垂直居中
