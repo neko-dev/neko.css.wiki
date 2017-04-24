@@ -1,6 +1,6 @@
 # helper 辅助
 
-### $[m/p]-{$direction}-{$level}
+### neko-[m/p]-{$direction}-{$level}
 
 > 边距和填充
 
@@ -9,10 +9,10 @@
 - $direction: l(eft), r(ight), t(op), b(ottom)
 - $level: 1-5 之间的等级。每个等级之间相差 8px
 
-### $helper-center
+### neko-helper-center
 
 > 使任意元素水平居中
 
-### $helper-valign
+### neko-helper-valign
 
 > 使任何元素垂直居中
