@@ -27,7 +27,7 @@
 - 800
 - 900
 
-# helper 辅助
+# Helper 辅助
 
 ### neko-[m/p]-{$direction}-{$level}
 
