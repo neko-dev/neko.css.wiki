@@ -1,4 +1,4 @@
-# helper 辅助
+# Shown 外观
 
 ### neko-color-{$color's name}(-{$depth})
 
@@ -22,10 +22,12 @@
 - 100
 - 200
 - 300
----
+- 500 (Default)
 - 700
 - 800
 - 900
+
+# helper 辅助
 
 ### neko-[m/p]-{$direction}-{$level}
 
