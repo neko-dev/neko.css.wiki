@@ -1,5 +1,32 @@
 # helper 辅助
 
+### neko-color-{$color's name}(-{$depth})
+
+> 颜色
+
+#### $color's name
+
+- Red
+- Indigo
+- Blue
+- Light Blue
+- Cyan
+- Teal
+- Green
+- Light Green
+- Grey
+- Blue Grey
+
+#### $depth
+
+- 100
+- 200
+- 300
+
+- 700
+- 800
+- 900
+
 ### neko-[m/p]-{$direction}-{$level}
 
 > 边距和填充
